@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>赵天翔 Photography | 个人摄影作品集</title>
+    <meta
+      name="description"
+      content="高端个人摄影作品集，涵盖人文纪实、自然风景、城市夜色与旅行影像。"
+    />
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="回到首页">
+        <span class="brand-mark">ZT</span>
+        <span>赵天翔 Photography</span>
+      </a>
+      <nav aria-label="主导航">
+        <a href="#work">作品</a>
+        <a href="#series">系列</a>
+        <a href="#about">关于</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-label="精选摄影作品">
+        <picture>
+          <source
+            media="(max-width: 760px)"
+            srcset="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1100&q=88"
+          />
+          <img
+            src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=2400&q=90"
+            alt="晨光中的山谷与湖面"
+          />
+        </picture>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <p class="eyebrow">Humanity · Landscape · Journey</p>
+          <h1>赵天翔</h1>
+          <p class="hero-copy">
+            以克制的色彩、真实的光线和安静的叙事，记录人文、风景与旅途之间转瞬即逝的气息。
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#work">浏览作品</a>
+            <a class="button secondary" href="#about">关于摄影师</a>
+          </div>
+        </div>
+        <div class="hero-meta" aria-label="作品统计">
+          <span><strong>42</strong> 精选作品</span>
+          <span><strong>8</strong> 城市与旷野</span>
+          <span><strong>4</strong> 长期项目</span>
+        </div>
+      </section>
+
+      <section class="intro-band" aria-label="摄影理念">
+        <p>
+          作品关注人的处境、环境的温度，以及光在一天中留下的细微层次。每一张照片都试图保留现场感，而不是过度修饰。
+        </p>
+      </section>
+
+      <section id="work" class="work-section">
+        <div class="section-heading">
+          <p class="eyebrow">Selected Works</p>
+          <h2>精选作品</h2>
+        </div>
+        <div class="filter-bar" role="tablist" aria-label="作品分类">
+          <button class="filter active" type="button" data-filter="all" role="tab" aria-selected="true">
+            全部
+          </button>
+          <button class="filter" type="button" data-filter="humanity" role="tab" aria-selected="false">
+            人文
+          </button>
+          <button class="filter" type="button" data-filter="landscape" role="tab" aria-selected="false">
+            风景
+          </button>
+          <button class="filter" type="button" data-filter="city" role="tab" aria-selected="false">
+            城市
+          </button>
+          <button class="filter" type="button" data-filter="travel" role="tab" aria-selected="false">
+            旅途
+          </button>
+        </div>
+
+        <div class="gallery" aria-live="polite">
+          <article class="photo-card wide" data-category="humanity">
+            <img src="https://images.unsplash.com/photo-1517457373958-b7bdd4587205?auto=format&fit=crop&w=1400&q=88" alt="人群在暖色灯光下聚集" />
+            <div class="photo-caption">
+              <span>人文</span>
+              <h3>黄昏后的广场</h3>
+            </div>
+          </article>
+          <article class="photo-card tall" data-category="landscape">
+            <img src="https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?auto=format&fit=crop&w=1200&q=88" alt="森林中的雾气和高树" />
+            <div class="photo-caption">
+              <span>风景</span>
+              <h3>雾林</h3>
+            </div>
+          </article>
+          <article class="photo-card" data-category="city">
+            <img src="https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=1200&q=88" alt="夜晚城市天际线" />
+            <div class="photo-caption">
+              <span>城市</span>
+              <h3>雨后的天际线</h3>
+            </div>
+          </article>
+          <article class="photo-card" data-category="travel">
+            <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=88" alt="公路通向远方山脉" />
+            <div class="photo-caption">
+              <span>旅途</span>
+              <h3>向西的路</h3>
+            </div>
+          </article>
+          <article class="photo-card tall" data-category="humanity">
+            <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=1200&q=88" alt="舞台灯光下的人群剪影" />
+            <div class="photo-caption">
+              <span>人文</span>
+              <h3>声浪</h3>
+            </div>
+          </article>
+          <article class="photo-card wide" data-category="landscape">
+            <img src="https://images.unsplash.com/photo-1470770903676-69b98201ea1c?auto=format&fit=crop&w=1400&q=88" alt="湖边木屋与远山" />
+            <div class="photo-caption">
+              <span>风景</span>
+              <h3>湖畔静默</h3>
+            </div>
+          </article>
+          <article class="photo-card" data-category="city">
+            <img src="https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=1200&q=88" alt="建筑窗户与光影" />
+            <div class="photo-caption">
+              <span>城市</span>
+              <h3>窗间秩序</h3>
+            </div>
+          </article>
+          <article class="photo-card" data-category="travel">
+            <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=1200&q=88" alt="山间公路和开阔天空" />
+            <div class="photo-caption">
+              <span>旅途</span>
+              <h3>云下山路</h3>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="series" class="series-section">
+        <div class="section-heading">
+          <p class="eyebrow">Long-form Projects</p>
+          <h2>影像系列</h2>
+        </div>
+        <div class="series-grid">
+          <article class="series-item">
+            <span>01</span>
+            <h3>市井温度</h3>
+            <p>街角、菜场、车站与夜市，记录城市中不被安排的真实时刻。</p>
+          </article>
+          <article class="series-item">
+            <span>02</span>
+            <h3>山河留白</h3>
+            <p>用大面积的光、雾、水面与天空，呈现自然景观中安静而持久的力量。</p>
+          </article>
+          <article class="series-item">
+            <span>03</span>
+            <h3>异地日记</h3>
+            <p>把旅行中的陌生感转化为视觉线索，保留路途里的偶然与迟疑。</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="about" class="about-section">
+        <div class="portrait">
+          <img src="https://images.unsplash.com/photo-1521119989659-a83eee488004?auto=format&fit=crop&w=1000&q=88" alt="摄影师肖像" />
+        </div>
+        <div class="about-copy">
+          <p class="eyebrow">About</p>
+          <h2>摄影，是把时间放慢一点。</h2>
+          <p>
+            赵天翔是一位关注人文与风景的独立摄影师。作品以自然光和现场叙事为核心，适合个人作品集、展览项目、品牌视觉故事与旅行专题拍摄。
+          </p>
+          <dl class="facts">
+            <div>
+              <dt>风格</dt>
+              <dd>克制、真实、电影感</dd>
+            </div>
+            <div>
+              <dt>城市</dt>
+              <dd>上海 / 杭州 / 可远程沟通</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="site-footer">
+      <span>© 2026 赵天翔 Photography</span>
+      <span>Humanity · Landscape · Journey</span>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
